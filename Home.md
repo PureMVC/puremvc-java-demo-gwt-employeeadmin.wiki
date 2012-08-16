@@ -10,5 +10,5 @@ This demo illustrates techniques for performing routine maintenance operations i
 Production - [Version 2.0](https://github.com/PureMVC/puremvc-java-demo-gwt-employeeadmin/blob/master/version.txt)
 
 ## Platforms / Technologies
-* [PHP-GTK](http://en.wikipedia.org/wiki/PHP-GTK)
-* [PHP](http://en.wikipedia.org/wiki/PHP)
+* [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
+* [Google Web Toolkit](http://en.wikipedia.org/wiki/Google_Web_Toolkit)
